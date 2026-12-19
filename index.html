@@ -1,0 +1,400 @@
+<!doctype html><html lang="zh-Hant"><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>夜城檔案 ｜ Cyberpunk RED</title>
+<style>
+*{box-sizing:border-box}body{--c:#ff747b;--r:#ff4656;--l:#432b30;margin:auto;max-width:1230px;padding:0 3% 36px;background:linear-gradient(90deg,#ffffff03 1px,transparent 1px),linear-gradient(#ffffff03 1px,transparent 1px),#080809;background-size:32px 32px;color:#fbf7f7;font:15px/1.55 "Microsoft JhengHei",sans-serif}
+header,nav,.row,h3{display:flex;align-items:center;gap:9px;flex-wrap:wrap}header{padding:22px 0}strong{font:bold italic 24px Arial;letter-spacing:-1px}b,strong i{color:var(--r)}small,label{color:#c7bbbc;font-size:13px}small{letter-spacing:1px}em{font: bold 16px Consolas,monospace;color:var(--c)}.push{margin-left:auto}button,input,select,textarea{font:inherit;color:inherit;border:1px solid #59373a;background:#21191b;border-radius:3px;padding:7px 11px;max-width:100%;min-width:0}button{cursor:pointer;font-weight:bold;font-size:14px}button:hover,.on{border-color:var(--c);color:var(--c);background:#400f16}button:disabled{opacity:.45;cursor:default}.hot{background:var(--r);color:#100305;border:0;padding:10px 18px}.hot:hover{background:#ff8992;color:black}nav{border-bottom:1px solid var(--l);margin-bottom:18px;gap:0}nav button{background:none;border:none;color:#cbbfc0;padding:13px 22px;border-bottom:3px solid transparent;border-radius:0}nav .on{border-bottom-color:var(--c)}
+section{background:#131214;border:1px solid var(--l);padding:18px;min-width:0;position:relative;border-radius:4px}section:before{content:"";position:absolute;left:-1px;top:-1px;height:2px;width:32px;background:var(--c)}h3{margin:0 0 15px;font-size:17px}h3 small{font:12px Consolas;letter-spacing:1.6px}.grid,.pair,.three,.stats{display:grid;gap:14px;align-items:start}.grid{grid-template-columns:1.4fr 1fr}.pair{grid-template-columns:repeat(2,minmax(0,1fr))}.three{grid-template-columns:repeat(3,minmax(0,1fr))}.stats{grid-template-columns:repeat(10,1fr);gap:6px;margin:14px 0}.stats label{min-width:0}.stats button{padding:9px 0;background:#131214}.stats span{display:block;font:bold 25px Consolas;margin:3px}.stats small{font-size:12px}.stats em{font-size:12px}
+input,select,textarea{background:#090809;color:#fffafa;width:100%;margin-top:4px}input[type=number]{width:76px}textarea{height:130px;resize:vertical}hr{border:0;border-top:1px solid var(--l);margin:14px 0}.big{font:bold 36px Consolas}.bar{height:12px;margin:9px 0 13px;background:#38262a;mask:repeating-linear-gradient(90deg,#000 0 4.5%,transparent 4.5% 5%)}.bar div{height:100%;background:var(--c)}.hero{background:linear-gradient(110deg,#411319,#110d0f 55%);padding:0 18px 0 0;overflow:hidden;gap:20px}.hero svg{width:130px;background:#25090e}.hero h2{margin:0;font-size:26px;overflow-wrap:anywhere}.hero>div{flex:1;min-width:120px}.line{padding:10px 0;border-top:1px solid var(--l)}.fill{flex:1;min-width:0}.list{max-height:230px;overflow:auto;overflow-wrap:anywhere}.result{border-left:3px solid var(--c);background:#300e13;padding:12px;margin:10px 0}main{display:grid;gap:14px}#toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#ff737d;color:#100506;font-weight:bold;padding:12px 22px;box-shadow:0 6px 30px #0009;pointer-events:none}#toast:empty{display:none}
+@media(max-width:850px){.grid,.three{grid-template-columns:1fr}.stats{grid-template-columns:repeat(5,1fr)}.hero{padding:10px;gap:10px}.hero svg{width:85px}nav button{flex:1;padding:10px 2px;font-size:13px}header{gap:6px}header small{display:none}section{padding:13px}.pair{gap:9px}.life{grid-template-columns:1fr}button{padding:8px}.hero .push{margin-left:0}#toast{width:90%}}
+body{color-scheme:dark;accent-color:var(--r)}.hot{color:#080304;background:#ff5965}summary{cursor:pointer;padding:7px 0}p{margin:8px 0 14px}.step{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}.step p{margin:0}.role{display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:10px}.role button{text-align:left;padding:16px}.role small{display:block;margin-top:7px;font-weight:400;letter-spacing:0}.guide{border-left:3px solid var(--r);padding:14px;background:linear-gradient(90deg,#340f14,#151113)}nav button{flex:1;white-space:nowrap}.guide b{color:#ff8992}input:focus,select:focus,textarea:focus{outline:2px solid var(--c)}@media(max-width:550px){nav button{font-size:12px}.role{grid-template-columns:1fr 1fr}.role button{padding:10px}.stats label{font-size:11px}.stats input{padding:8px 4px}}
+ .bio{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px}.bio label{display:grid;align-content:start}.bio label:last-child{grid-column:span 2}.fx{display:block;width:100%;padding:7px 10px;margin:6px 0;background:#210f12;border-left:2px solid var(--r);font-size:13px;line-height:1.7;color:#dacacc;overflow-wrap:anywhere}.fx em{font-size:15px;color:#ff9299}.fx small{letter-spacing:0}.hero .fx{width:auto;margin-right:10px}.hero h2{line-height:1.3}.line{min-width:0;overflow-wrap:anywhere}.line .fx{margin:0}.hero .id{padding:10px 0}.grid main{min-width:0}.hero .id small{overflow-wrap:anywhere}button:focus-visible{outline:2px solid white} @media(max-width:850px){.bio{grid-template-columns:repeat(2,minmax(0,1fr))}.hero .fx{width:100%;margin:0}}
+
+.sheet{--ink:#eb3042;--line:#523136;gap:10px}
+.sheet section{border-radius:0;border:1px solid var(--line);background:#100f11;padding:14px;min-width:0}
+.sheet section:before{display:none}
+.sheet h3{position:relative;margin:-15px -15px 12px;padding:5px 14px;font-weight:900;color:white;letter-spacing:2px;background:linear-gradient(120deg,#bf1427 0 46%,#69121e 46% 48%,#32151b 48%);clip-path:polygon(0 0,calc(100% - 14px) 0,100% 14px,100% 100%,0 100%)}
+.sheet h3 small{margin-left:auto;color:#f7d7db;font-weight:bold;letter-spacing:1px}
+.sheet h3:after,.barcode{content:'';width:38px;height:16px;background:repeating-linear-gradient(-60deg,#f2384c 0 3px,transparent 3px 6px)}
+.sheet .hero{order:-3;background:linear-gradient(115deg,#420b11,#170f12 35%,#0c0c0d 80%);padding:0 16px 0 0;gap:16px;border-top:3px solid var(--ink);clip-path:polygon(0 0,98% 0,100% 16px,100% 100%,0 100%)}
+.sheet .hero svg{width:144px;border-right:3px solid var(--ink)}
+.sheet .hero h2{font-size:30px;font-weight:900;letter-spacing:1px}
+.sheet .hero .fx{max-width:245px}
+.sheet .hero .id{min-width:145px}
+.sheet .stats{order:-2;gap:5px;margin:0}
+.sheet .stats button{background:#141113;border:1px solid #70333a;padding:0 0 5px;border-radius:0}
+.sheet .stats em{display:block;background:#b71626;color:#fff;padding:3px;font:italic bold 15px Arial;letter-spacing:2px}
+.sheet .stats span{font:900 27px Consolas;margin:0}
+.sheet .stats small{color:#e3dbdb}
+.sheet .stats button:hover{border-color:white}
+.sheet .grid{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:12px}
+.sheet .grid main{gap:14px}
+.sheet .guide{order:3;padding:3px 12px}
+.sheet .fx{background:#201316;border-color:#c02b38;margin:0;padding:5px 9px}
+.sheet .line{gap:6px}.sheet .line .fx+.fx{background:transparent}
+.sheet .fx small{font-size:12px}
+.sheet .bar{height:15px}.sheet button,.sheet input{border-radius:0}
+.sheet .big{font-size:43px;line-height:1}
+.sheet .guide summary{color:#fea6aa}
+.sheet .skillrow{display:grid;grid-template-columns:2fr 1.4fr .9fr .9fr .9fr;align-items:center;text-align:center;gap:1px;background:#432e32}
+.skillrow>*{background:#181417;padding:5px 2px;min-width:0;overflow-wrap:anywhere}
+.skillrow>:first-child{text-align:left;padding-left:7px}
+.skillrow small{color:#fff;background:#462027;letter-spacing:0}
+.skillrow b{color:#ff9299}.skillrow em{line-height:1.45}
+.sheet .skillrow+.fx{margin-bottom:6px;padding:3px 8px}
+.sheet .skillrow+.fx small,.sheet .skillrow+.fx br{display:none}
+.sheet .skillrow+.fx em{font-size:13px}
+.intel{white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px;margin:6px 0 13px}.sheet .line .fill{min-width:95px}
+@media(max-width:850px){.sheet .grid{grid-template-columns:minmax(0,1fr)}.sheet .hero{padding:8px;gap:8px}.sheet .hero svg{width:74px}.sheet .hero h2{font-size:22px}.sheet .hero .fx{max-width:none}.sheet h3{letter-spacing:0}.sheet h3 small{font-size:11px}.sheet h3:after{width:17px}.sheet .skillrow{font-size:13px}.sheet .stats em{font-size:13px}.sheet .stats span{font-size:22px}}
+
+body{isolation:isolate;background-color:#060506;background-image:linear-gradient(90deg,#ff304409 1px,transparent 1px),linear-gradient(#ff304409 1px,transparent 1px);background-size:36px 36px}
+.noise,.noise:before,.noise:after{position:fixed;inset:0;pointer-events:none}
+.noise{z-index:-1;overflow:hidden;background:radial-gradient(ellipse at 0 20%,#93001636,transparent 38%),radial-gradient(ellipse at 100% 68%,#ad0c1d29,transparent 36%),repeating-linear-gradient(transparent 0 3px,#ff445009 3px 4px)}
+.noise:before,.noise:after{content:"";inset:-5%;background:repeating-linear-gradient(110deg,#fe273e40 0 2px,transparent 2px 8px),linear-gradient(90deg,#ca031e85,transparent 36% 68%,#c4071b85);clip-path:polygon(0 9%,24% 9%,24% 9.4%,0 9.4%,0 29%,100% 29%,100% 29.5%,0 29.5%,0 30%,15% 30%,15% 31%,0 31%,0 69%,100% 69%,100% 70%,0 70%,0 89%,29% 89%,29% 89.3%,0 89.3%);animation:signal 8s steps(1) infinite}
+.noise:after{animation-delay:-3s;animation-duration:11s;opacity:.48;scale:-1}
+@keyframes signal{0%,100%{transform:translate(0,0)}34%{transform:translate(2%,2%)}35%{transform:translate(-3%,1%)}37%{transform:translate(0,-4%)}70%{transform:translate(-1%,-1%)}71%{transform:translate(3%,-3%)}74%{transform:translate(0,2%)}}
+.quiet .noise:before,.quiet .noise:after{display:none}
+@media(prefers-reduced-motion:reduce){.noise:before,.noise:after{animation:none}}
+#fxSwitch{font-size:12px;color:#ffc0c4}
+.sheet.editor{gap:16px}
+.editor .step{order:0;background:linear-gradient(100deg,#380a11,#140e10);border-left:5px solid #ef2339}
+.editor .step b{font:italic 900 18px Arial;color:#ff6878}
+.editor .role button{background:linear-gradient(-45deg,#8c1925 0 9px,#191416 9px);border-color:#573139;border-left:3px solid #921725;font-size:18px}
+.editor .role button.on,.editor .role button:hover{background:linear-gradient(-45deg,#ff4255 0 10px,#41121c 10px);border-color:#ff5260}
+.editor label{color:#f7ced0;font-weight:bold}
+.editor input,.editor textarea,.editor select{border:1px solid #46292d;border-bottom:2px solid #84333e;border-radius:0;font-weight:400}
+.editor .stats label{background:#aa1426;text-align:center;color:white;padding-top:4px;overflow-wrap:anywhere}
+.editor .stats input{display:block;width:100%;text-align:center;font:bold 23px Consolas;padding:5px 0}
+.editor .life section>.row:first-child,.editor>section>.row:first-child{border-bottom:2px solid #9f1928;padding-bottom:9px;margin-bottom:7px;font-weight:700}
+.editor section>.row:first-child>em{background:#bf1427;color:white;padding:4px 13px 4px 7px;clip-path:polygon(0 0,100% 0,78% 100%,0 100%);font:italic bold 16px Arial}
+.editor>label{display:block;background:linear-gradient(115deg,#b31226 0 30%,#2c1519 30%);padding:6px 0 0 12px;color:white;font-size:15px}
+.editor>label textarea{display:block;width:calc(100% + 12px);max-width:none;margin:6px 0 0 -12px;font-size:15px}
+.editor #rows .line{background:#171215;padding:8px;border-left:2px solid #762532}
+.identity{display:grid;grid-template-columns:162px 1fr;gap:18px;align-items:center}
+.face{display:block;padding:0;background:#160b0e;border:1px solid #98212d;position:relative;overflow:hidden;width:100%;aspect-ratio:1}
+.face img,.face svg{display:block;width:100%;height:100%;object-fit:cover}
+.face span{position:absolute;bottom:0;left:0;right:0;padding:5px;background:#14060add;color:#fff}
+.sheet .hero .face{width:132px;flex:none}.sheet .hero .face svg{width:100%;border:0}
+.hero .face span{opacity:0}.hero .face:hover span,.hero .face:focus span{opacity:1}
+@media(max-width:850px){.identity{grid-template-columns:1fr}.identity aside{display:flex;align-items:center;gap:12px}.identity .face{width:116px}.sheet .hero .face{width:82px}.editor .stats label{font-size:11px}header{gap:6px;padding:12px 0}header strong{font-size:20px}.editor .step b{font-size:15px}}
+#paper{display:none}
+@page{size:A4 portrait;margin:11mm}
+@media print{
+*{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+body{background:white!important;margin:0;padding:0;color:#111;max-width:none;color-scheme:light}
+body>:not(#paper){display:none!important}
+#paper{display:block}
+}
+@media screen{#paper.sizing{position:fixed;display:block;left:-500mm;top:0;width:188mm;visibility:hidden;pointer-events:none}}
+@media all{
+#paper{color:#111;font:10pt/1.4 "Microsoft JhengHei",sans-serif;overflow-wrap:anywhere}
+#paper .mast{display:flex;gap:5mm;align-items:center;border-top:5px solid #b71529;border-bottom:2px solid #111;padding:3mm 0}
+#paper .mast img,#paper .mast svg{width:28mm;height:28mm;object-fit:cover;flex:none;background:#120b0d}
+#paper h1{margin:0;font-size:21pt}#paper strong{font-size:14pt}#paper h3{margin:3mm 0 1mm;background:linear-gradient(115deg,#b41629 42%,#23151a 42%);padding:1mm 3mm;color:white;font-size:11pt;break-after:avoid;justify-content:space-between}
+#paper small{font:9pt Consolas;color:inherit}
+#paper table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:9pt;text-align:center;margin:2mm 0}
+#paper th{background:#27171b;color:white}#paper td,#paper th{padding:1mm;border:1px solid #b09699}
+#paper tr:nth-child(even){background:#f7edef}#paper tr,#paper .mast,#paper .fx{break-inside:avoid}
+#paper .numbers td{font:bold 15pt Consolas}
+#paper p{margin:1.5mm 0;white-space:pre-wrap}
+#paper .fx{background:#fff;color:#111;margin:1mm 0;padding:1mm 2mm;border-color:#b71529}#paper em{color:#9b1123;font-size:10pt}
+#paper .fx br{display:none}#paper .fx small{margin-left:4mm;font-family:inherit}
+#paper .data{border-bottom:1px solid #c7baba;padding:1mm 0;white-space:pre-wrap}
+#paper b{color:#921126}
+#paper .side{display:flow-root}
+#paper .side+.side{break-before:page}
+#paper .band{display:flex;gap:3mm;align-items:center;border-top:1.5mm solid #a50f21;border-bottom:.55mm solid black;padding:2mm 0;break-inside:avoid}
+#paper .serial{margin-left:auto;background:#21191c;color:white;padding:1.5mm 3mm;font:bold italic 11pt Consolas;white-space:nowrap}
+#paper .serial:before{content:"";display:inline-block;width:9mm;height:3mm;margin-right:2mm;background:repeating-linear-gradient(115deg,#ff4759 0 1mm,transparent 1mm 1.6mm)}
+#paper h3{clip-path:polygon(0 0,98% 0,100% 45%,100% 100%,0 100%);letter-spacing:.5mm}
+#paper .split{display:grid;grid-template-columns:1fr 1fr;gap:3mm;align-items:start}
+#paper .split table{font-size:8.6pt}
+#paper .split td:first-child,#paper .split th:first-child{width:29%;text-align:left}
+#paper .split td:last-child,#paper .split th:last-child{width:23%}
+#paper .split td:nth-child(2),#paper .split th:nth-child(2){width:19%}
+#paper .split td,#paper .split th{padding:.55mm .2mm}
+#paper .front .mast{padding:1.5mm 0}
+#paper .front h3{margin-top:2mm}
+#paper .front .data{padding:.55mm 0}
+#paper .back td{text-align:left;white-space:pre-wrap;padding:1.4mm 2mm;vertical-align:top}
+#paper .back th{background:#392329}
+#paper .back .pairs td:nth-child(odd){background:#382327;color:white;width:17%;font-weight:bold}
+#paper .back .pairs td:nth-child(even){width:33%}
+#paper .back .data{padding:2mm;border-left:1mm solid #bd1328;background:#fcf7f7}
+#paper .journal{white-space:pre-wrap;line-height:1.75;padding:1mm 2mm;min-height:16mm;background:repeating-linear-gradient(transparent 0 calc(1.75em - 1px),#dfd8da calc(1.75em - 1px) 1.75em);orphans:2;widows:2}
+#paper .tight{font-size:9pt;line-height:1.23}
+#paper .tight .data,#paper .tight td,#paper .tight th{padding:.45mm}
+#paper .tight h3{margin:1.5mm 0 .6mm;padding:.6mm 2mm}
+#paper .tight table{margin:1mm 0}
+#paper .tight .journal{line-height:1.5;background:none;min-height:0}
+#paper .tight .split table{font-size:8pt}
+#paper .tight .mast img,#paper .tight .mast svg{width:22mm;height:22mm}
+#paper .tight .fx{margin:.5mm 0;padding:.35mm 1mm}
+}
+.switch{display:flex;align-items:center;gap:10px;padding:8px;cursor:pointer;color:#f5eeee;font-size:15px}.switch input{width:19px;height:19px;margin:0;flex:none}.switch:has(:checked){background:#46151e;color:white}.wide{flex:1 1 180px;overflow-wrap:anywhere}.sheet .line label{min-width:0;max-width:100%}#trauma summary{background:#2f171d;padding:9px}.sheet #trauma{margin-bottom:10px}
+</style>
+<div class=noise aria-hidden=true></div><header><strong>CYBERPUNK <i>RED</i></strong><small>／ 夜城 ／ 邊緣行者檔案庫</small><span class=push></span><small id=status></small><button id=fxSwitch onclick="changeFX(!document.body.classList.contains('quiet'))">故障特效 ON</button><button onclick="backup()">匯出 JSON</button><button onclick="file.click()">匯入 JSON</button><input hidden id=file type=file accept=".json"></header>
+<input hidden type=file id=photo accept="image/jpeg,image/png,image/webp"><article id=paper></article><nav></nav><main></main><div role=status id=toast></div>
+<script>
+const skills={"肩扛武器":"REF","急救":"TECH","官僚":"INT","搏鬥":"DEX","審問":"COOL","說服":"COOL","戰術":"INT","攝影/電影":"TECH","偽造":"TECH","演奏樂器":"TECH","追蹤":"INT","資料庫查詢":"INT","近戰武器":"DEX","抵抗酷刑/藥物":"WILL","運動":"DEX","交易":"COOL","專注":"WILL","街頭智慧":"COOL","商業":"INT","閃避":"DEX","本地專家":"INT","手槍":"REF","隱匿":"DEX","推理":"INT","穿搭風格":"COOL","密碼學":"INT","會計":"INT","犯罪學":"INT","電子/安全技術":"TECH","教育":"INT","交談":"EMP","扒竊":"TECH","作曲":"INT","照護":"TECH","撬鎖":"TECH","賄賂":"COOL","洞察人心":"EMP","駕駛陸地車輛":"REF","表演":"COOL","隱藏/揭示物品":"INT","察覺":"INT"}, stats={INT:'智力',REF:'反射',DEX:'靈巧',TECH:'技術',COOL:'酷勁',WILL:'意志',LUCK:'幸運',MOVE:'移動',BODY:'身體',EMP:'同理心'}
+const tables={
+文化起源:'北美 中南美洲 西歐 東歐 中東／北非 撒哈拉以南非洲 南亞 東南亞 東亞 大洋洲／太平洋島嶼',
+個性:'害羞神祕 叛逆暴烈 高傲冷漠 感性衝動又固執 挑剔易怒又緊張 沉穩認真 魯莽冒失 擅長欺瞞 聰明冷淡 友善外向',
+穿著:'通用時尚 休閒運動 都市炫光 商務正裝 頂級時裝 波西米亞 流浪風 幫派色彩 遊牧皮革 亞洲流行',
+髮型:'莫霍克 雜亂長髮 尖刺短髮 狂野蓬亂 光頭 條紋 大膽髮色 俐落短髮 短捲髮 長直髮',
+最重視:'金錢 榮譽 承諾 誠實 知識 復仇 愛 權力 家庭 友誼',
+待人態度:'保持中立 保持中立 喜歡大多數人 討厭大多數人 利用完就丟 每個人都很珍貴 消滅擋路的人 誰都不可信 希望人類滅絕 相信人性美好',
+家庭背景:'企業高層 企業經理 企業技術員 遊牧部族 幫派家庭 戰鬥區居民 都市流浪者 巨型建築住戶 重建拓荒者 邊緣行者',
+成長環境:'無人照管的街頭 封閉企業區 逐地遷徙的部族 運輸商隊 衰敗的高級社區 戰鬥區廢樓 巨型建築 重建中的廢城 海上浮城 企業豪華摩天樓',
+家庭危機:'遭背叛而一無所有 經營失敗破產 全家被放逐 家人被捕，獨自逃出 家人全數失蹤 滅門後獨活 捲入長期陰謀 一家離散 世代結仇 繼承家族債務',
+人生目標:'洗刷惡名 掌握權力 不惜代價離開街頭 報復所有冒犯者 擺脫過去 找出毀了我人生的人復仇 取回應得之物 拯救重要的人 揚名立萬 受人敬畏',
+朋友:'如兄姊 如弟妹 師父 同事或搭檔 舊情人 昔日死敵 如父母 童年玩伴 街頭舊識 志同道合者',
+敵人:'昔日好友 舊情人 疏遠的親戚 童年死對頭 部屬 前雇主 搭檔或同事 企業高層 政府官員 改造幫派',
+結仇原因:'失去顏面或地位 失去親友 公開受辱 被指責懦弱 遭背叛或拋棄 求職或求愛被拒 互看不順眼 情敵 商業對手 遭栽贓',
+再見面時:'避開 避開 動手廝殺 動手廝殺 暗中報復 暗中報復 出言攻擊 出言攻擊 設局栽贓 謀殺或致殘',
+悲戀:'意外身亡 神祕失蹤 無法繼續 目標或仇恨阻隔 遭綁架 精神失常或神機錯亂 自殺 戰死 被情敵取代 監禁或流放'}
+const keys=Object.keys, groups={朋友:['朋友'],敵人:['敵人','結仇原因','再見面時'],悲戀:['悲戀']},tabs=['角色簡卡','屬性技能','生命軌跡','裝備義體','角色資料']
+function fresh(){return {name:'',role:'',auto:true,max:40,hp:40,sp:0,luck:6,mod:0,use:0,dv:0,pen:0,log:[],fav:['察覺','閃避','急救','隱匿'],guns:[],...Object.fromEntries(keys(stats).map(k=>[k,6]))}}
+let s=fresh()
+let page=0, timer,undo,query='',amt=1
+const $=q=>document.querySelector(q),esc=v=>String(v??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;'),map=(a,f)=>a.map(f).join(''),die=(n=10)=>1+Math.floor(Math.random()*n),btn=(t,a,c='')=>'<button class="'+c+'" onclick="'+a+'">'+t+'</button>',field=(t,k,num=false)=>'<label>'+t+'<input '+(num?'type=number ':'')+'data-k="'+k+'" value="'+esc(s[k]??(num?0:''))+'"></label>',note=(t,k)=>'<label>'+t+'<textarea data-k="'+k+'">'+esc(s[k])+'</textarea></label>',title=(t,en)=>'<h3>'+t+' <small>'+en+'</small></h3>'
+try{s=JSON.parse(localStorage.redCard)||s}catch{}
+const roles={'搖滾客':'魅力影響｜識別粉絲、帶動人心','獨武俠':'戰鬥意識｜搶佔先機','械鬥匠':'製造｜電子與安防專家','醫技師':'醫療｜手術與救治','竄網使':'介面｜侵入網路架構'}
+function migrate(){
+const aliases={'搖滾':'搖滾客','傭兵':'獨武俠','技工':'械鬥匠','網行者':'竄網使'}
+if(Object.hasOwn(aliases,s.role))s.role=aliases[s.role]
+if(!Object.hasOwn(roles,s.role))s.role=''
+s.injuries=Array.isArray(s.injuries)?[...new Set(s.injuries.filter(n=>Number.isInteger(n)&&n>=2&&n<=12))]:[]
+s.resetInj=Array.isArray(s.resetInj)?s.resetInj.filter(n=>s.injuries.includes(n)):[]
+if(!Array.isArray(s.items))s.items=[]
+s.guns.forEach(w=>{if(w.length===6)w.push('','')})
+}
+function chooseRole(k){s.role=k;draw()}
+function bonus(k){if(s.role==='械鬥匠'&&k==='電子/安全技術')return 4
+return s.role==='搖滾客'&&s.fan&&['EMP','COOL'].includes(skills[k])?2:0}
+function rolePanel(){
+let r=s.role
+if(!Object.hasOwn(roles,r))return ''
+let text={
+搖滾客:'看得出誰是你的粉絲。對粉絲做同理心或酷相關技能檢定時加 2，王見王也適用。換成其他對象時，記得切回一般目標。',
+獨武俠:'交火前就看穿對手的動作。每次擲先攻都加 4，平手重擲時也算。這項加值只影響出手順序，攻擊、傷害和閃避照常計算。',
+械鬥匠:'電子／安全技術技能加 4。拆警報、處理電子鎖或排除保全設備故障時都能派上用場。技能頁填原始等級，簡卡會加上職業加值。照抄已含加值的預製卡時，先扣掉這 4 點。',
+醫技師:'你能用手術處理截肢、氣胸與脊髓損傷。簡易卡手術等級為 4。穩定傷勢仍用急救或照護。治療重創要花 4 小時，不能替自己動手術。各傷勢的難度見簡卡重創表。',
+竄網使:'每回合最多可執行 1 次駭客動作，佔用本回合的「其他動作」。仍可移動，但不能再執行其他動作。依行動填程式加值或攻擊值，沒有加值時填 0。'}[r]
+let extra=r==='搖滾客'?btn(s.fan?'目標是粉絲 ＋2':'目標是一般人','s.fan=!s.fan;draw()',s.fan?'on':'')+formula('王見王',[['COOL',s.COOL],...(s.fan?[['粉絲',2]]:[]),...injury()]):r==='獨武俠'?initiative():r==='械鬥匠'?check('電子/安全技術'):r==='醫技師'?formula('手術',[['TECH',s.TECH],['手術',4],...injury()]):field('程式加值或攻擊值 ','net',1)+formula('介面',[['介面',4],['程式',s.net||0],...injury()])
+return '<section>'+title(r+' ／ '+roles[r].split('｜')[0],r==='竄網使'?'團規 · 介面 4 階':'EASY MODE')+'<p>'+text+'</p>'+extra+'</section>'}
+const trauma=[
+['手臂截斷','放下斷臂持有的物品。死亡豁免懲罰 ＋1','無','手術 DV17'],
+['手掌截斷','放下斷手持有的物品。死亡豁免懲罰 ＋1','無','手術 DV17'],
+['氣胸','MOVE −2。死亡豁免懲罰 ＋1','照護 DV15','手術 DV15'],
+['肋骨斷裂','該回合步行超過 4 公尺，回合結束時直接扣 5 HP','照護 DV13','照護 DV15 或手術 DV13'],
+['斷臂','該手臂無法使用，放下手中物品','照護 DV13','照護 DV15 或手術 DV13'],
+['異物','該回合步行超過 4 公尺，回合結束時直接扣 5 HP','急救或照護 DV13','快修成功即治癒'],
+['斷腿','MOVE −4','照護 DV13','照護 DV15 或手術 DV13'],
+['撕裂的肌肉','近戰攻擊 −2','急救或照護 DV13','快修成功即治癒'],
+['脊髓損傷','下回合只能移動。死亡豁免懲罰 ＋1','照護 DV15','手術 DV15'],
+['手指粉碎','使用傷手的動作 −4，請在修正欄手動套用','照護 DV13','手術 DV15'],
+['腿部截斷','MOVE −6，無法閃避攻擊。死亡豁免懲罰 ＋1','無','手術 DV17']]
+function active(n){return s.critical&&s.injuries?.includes(n)}
+function penalty(){return s.pen+[2,3,4,10,12].filter(n=>active(n)&&!s.resetInj?.includes(n)).length}
+function melee(k){return ['近戰武器','搏鬥'].includes(k)}
+function muscle(k){return active(9)&&melee(k)?-2:0}
+function setTrauma(n,on){
+if(n===0)s.critical=on
+else {s.injuries=on?[...(s.injuries||[]),n]:(s.injuries||[]).filter(x=>x!==n);s.resetInj=(s.resetInj||[]).filter(x=>x!==n)}
+draw();let menu=$('#trauma');if(menu){menu.open=true;let el=menu.querySelector('[value="'+n+'"]');if(el)el.focus({preventScroll:true})}}
+function criticalPanel(){
+let list=s.injuries||[]
+return '<section>'+title('重創','CRITICAL INJURY')+'<label class=switch><input type=checkbox role=switch '+(s.critical?'checked':'')+' onchange="setTrauma(0,this.checked)">重創狀態 '+(s.critical?'已啟用':'已關閉')+'</label><p><small>傷害骰出至少兩個 6，另扣 5 HP，再手擲 2D6 查表。勾選只套用效果，不扣血。關閉開關可暫停全部效果。</small></p>'+(s.critical?'<details id=trauma><summary>選取傷勢（可複選）　'+list.length+' 項</summary>'+map(trauma,([name],i)=>'<label class="switch line"><input type=checkbox value="'+(i+2)+'" '+(active(i+2)?'checked':'')+' onchange="setTrauma('+(i+2)+',this.checked)">'+(i+2)+'　'+name+'</label>')+'</details>'+map(list,n=>{let [name,t,q,h]=trauma[n-2];return fx(name+'　'+t,'快修：'+q+' ／ 治療：'+h+(s.resetInj?.includes(n)?' ／ 已穩定，豁免懲罰已清除':''))})+'<small>移動、近戰與死亡豁免公式已更新。其他效果請手動處理。快修通常持續至當日結束，治療成功後取消勾選。</small>':'')+'</section>'}
+function fx(t,detail=''){return '<div class=fx><em>'+esc(t)+'</em>'+(detail?'<br><small>'+esc(detail)+'</small>':'')+'</div>'}
+function signed(n){return (n<0?' − ':' ＋ ')+Math.abs(n)}
+function formula(label,parts,target=''){
+let n=parts.reduce((sum,a)=>sum+a[1],0)
+return fx(label+'　1D10'+signed(n)+(target?'　'+target:''),parts.map(([k,v])=>k+' '+v).join(' ／ '))}
+function injury(){return wound()?[['傷勢',wound()]]:[]}
+function check(k,attack=false,dv=s.dv){
+let parts=[[skills[k],s[skills[k]]],[k,s[k]||0]]
+if(bonus(k))parts.push(['職業',bonus(k)])
+if(muscle(k))parts.push(['肌肉撕裂',-2]);if(active(12)&&k==='閃避')return fx('腿部截斷 · 無法閃避攻擊');if(attack&&melee(k))dv=0
+parts.push(...injury())
+if(s.mod)parts.push(['修正',s.mod])
+if(s.use)parts.push(['幸運',s.use])
+return formula(attack?'攻擊':'檢定',parts,dv?'＞ DV '+dv:attack&&['近戰武器','搏鬥'].includes(k)?'＞ 對方閃避':'')}
+function initiative(){return formula('先攻',[['REF',s.REF],...(s.role==='獨武俠'?[['戰鬥意識',4]]:[])])}
+function medical(){let dv=s.hp<1?15:wound()?13:10
+return (s.hp<1?field('累計豁免次數 ','pen',1)+btn('已做豁免 · 懲罰＋1','s.pen++;draw()')+fx('死亡豁免　1D10 ＋ '+penalty()+' ＜ 身體 '+s.BODY,'每回合開始時檢定。已計入重創懲罰，穩定後重設。自然 10 必敗，每次擲完加 1 懲罰。'):'')+(s.hp<s.max&&!s.stable?'<details><summary>穩定傷勢 · 二選一</summary>'+check('急救',false,dv)+check('照護',false,dv)+'</details>':'')}
+function weapon(w,i){return '<div class="row line"><div class=fill>'+esc(w[0]||'未命名武器')+'<br><small>ROF '+w[3]+'　'+(w[5]?w[4]+'/'+w[5]+' 發':'近身')+'</small></div>'+(w[6]?'<small class=wide>'+esc(w[6])+'</small>':'')+(w[5]?btn('扣 1 發','spendAmmo('+i+')')+btn('換彈','s.guns['+i+'][4]='+w[5]+';draw()'):'')+check(w[1],true)+fx('傷害　'+w[2]+'D6','至少兩顆 6 觸發重創，另加 5 直接傷害，再擲 2D6 查表。')+'</div>'}
+function spendAmmo(i){if(!s.guns[i][4])return say('彈匣見底。換彈！');s.guns[i][4]--;draw()}
+function spendLuck(){if(!s.use)return say('先填入要押的幸運點。');s.luck-=s.use;s.use=0;draw()}
+function recalc(){if(!s.auto)return
+let full=s.hp===s.max;s.max=10+5*Math.ceil((s.BODY+s.WILL)/2);s.hp=full?s.max:Math.min(s.max,s.hp)}
+function points(){return 62-keys(stats).reduce((n,k)=>n+s[k],0)}function budget(){return '剩餘 '+points()+' 點　／　HP 上限 '+s.max+'　／　重傷 ≤ '+Math.floor(s.max/2)}
+migrate()
+if(!s.role)s.ready=false
+recalc()
+const order=[4,1,3,2,0]
+page=s.ready?0:4
+function step(n,t,action=''){return '<div class="guide step"><p><b>0'+n+' / 05</b>　'+t+'</p>'+action+'</div>'}
+function next(n){return btn('下一步 · '+tabs[order[n]],'go('+order[n]+')','hot')}
+function finish(){if(!s.max||!Object.hasOwn(roles,s.role)){go(4);say('檔案未齊。選好職業，確認 HP。');return}let missing=[];if(s.auto&&points()!==0)missing.push(points()>0?'屬性剩餘 '+points()+' 點':'屬性超出 '+(-points())+' 點');if(!s.name)missing.push('未填代號');if(!keys(skills).some(k=>s[k]))missing.push('未填技能等級');if(!s.guns.length)missing.push('未填武器');if(missing.length&&!confirm(missing.join('、')+'。仍要接入角色簡卡嗎？'))return;s.ready=true;go(0)}
+
+function save(){try{localStorage.redCard=JSON.stringify(s);$('#status').textContent='● 本機同步完成'}catch{$('#status').textContent='寫入失敗，立即匯出備份'}}
+function say(t){$('#toast').textContent=t;clearTimeout(timer);timer=setTimeout(()=>$('#toast').textContent='',3200)}
+function pick(k){return tables[k].split(' ')[die()-1]}
+function randomLife(){undo={...s};for(let k of keys(tables).slice(0,10))if(!s['鎖'+k])s[k]=pick(k)
+for(let g in groups)if(!s['鎖'+g]){s[g+'數']=Math.max(0,die()-7);for(let i=0;i<s[g+'數'];i++)for(let k of groups[g])s[k+i]=pick(k)}
+draw()}
+function lock(k){return btn(s['鎖'+k]?'已鎖':'鎖定',"s['鎖"+k+"']=!s['鎖"+k+"'];draw()",s['鎖'+k]?'on':'')}
+function choice(k,id=k){return '<div class=row><input class=fill list="opts'+id+'" aria-label="'+id+'" placeholder="自填或選取…" data-k="'+id+'" value="'+esc(s[id])+'"><datalist id="opts'+id+'">'+map([...new Set(tables[k].split(' '))],v=>'<option value="'+esc(v)+'"></option>')+'</datalist>'+btn('重擲',"s['"+id+"']=pick('"+k+"');draw()")+'</div>'}
+function life(){return step(4,'親手寫下過去，或交給夜城決定。朋友、仇家、悲戀各自抽取，可能一個也沒有。')+'<section><div class=row><strong>生命軌跡</strong><small>鎖定的記憶、姓名與筆記不會被覆寫</small><span class=push></span>'+(undo?btn('還原隨機','restoreLife()'):'')+btn('⚄ 隨機未鎖定項目','randomLife()','hot')+'</div></section><div class="pair life">'+map(keys(tables).slice(0,9),(k,i)=>'<section><div class=row><em>'+String(i+1).padStart(2,'0')+'</em>'+k+'<span class=push></span>'+lock(k)+'</div>'+choice(k)+'</section>')+'</div>'+map(keys(groups),(g,i)=>'<section><div class=row><em>'+(i+10)+'</em>'+g+'<input type=number min=0 max=3 aria-label="'+g+'人數" data-k="'+g+'數" value="'+(+s[g+'數']||0)+'"><small>1D10 − 7，最低 0</small><span class=push></span>'+lock(g)+'</div>'+map(Array.from({length:+s[g+'數']||0}),(_,i)=>'<hr>'+field('姓名或代號',g+'名'+i)+map(groups[g],k=>'<small>'+k+'</small>'+choice(k,k+i)))+'</section>')+ '<section><div class=row><em>13</em> 人生目標<span class=push></span>'+lock('人生目標')+'</div>'+choice('人生目標')+'</section>'+note('街頭往事與人脈紀錄','story')+btn('完成建檔 · 接入角色簡卡','finish()','hot')}
+function restoreLife(){for(let k of keys(tables))for(let suffix of ['','數',0,1,2])s[k+suffix]=undo[k+suffix];undo=null;draw()}
+const wound=()=>s.hp<1?-4:s.hp<=s.max/2?-2:0,base=k=>s[skills[k]]+(s[k]||0)+bonus(k),move=()=>Math.max(1,s.MOVE-(s.hp<1?6:0)-(active(4)?2:0)-(active(8)?4:0)-(active(12)?6:0))
+function log(t){s.log.unshift(t);s.log.length=Math.min(s.log.length,40);say(t);draw()}
+function rangeDV(){
+let range=$('#distance').selectedIndex,kind=$('#kind').selectedIndex
+let dv=[[13,15,20,25,30,30],[13,15,20,25,30,35],[17,16,15,13,15,20,25,30]][kind][range]
+if(!dv)return say('超出有效射程，原 DV 保持不變')
+s.dv=dv;draw();say('已套用 DV '+dv)
+}
+function hit(mode){let n=mode?amt:Math.max(0,amt-s.sp);if(!mode&&n)s.sp--;let old=s.hp;s.hp=Math.min(s.max,s.hp-n);if(n)s.stable=false;log((mode?'直接傷害':'扣甲後傷害')+' '+Math.abs(old-s.hp)+' ｜ HP '+s.hp)}
+function recovery(){if(s.hp>=s.max)return ''
+return s.stable&&s.hp>0?btn('休息一天 ＋'+s.BODY,'restDay()','on'):btn('已通過穩定檢定','stabilize()','on')}
+function stabilize(){s.stable=true;if(s.hp<1)s.hp=1;s.pen=0;s.resetInj=s.injuries.filter(n=>[2,3,4,10,12].includes(n));log('傷勢已穩定 ｜ HP '+s.hp)}
+function restDay(){s.hp=Math.min(s.max,s.hp+s.BODY);log('休息一天 ｜ HP '+s.hp)}
+const portrait=`<svg viewBox="0 0 140 122" aria-label="義體頭盔"><defs><pattern id="p" width="5" height="5" patternUnits="userSpaceOnUse"><path stroke="#75262a" d="M0 0H5"/></pattern></defs><rect width="140" height="122" fill="url(#p)"/><circle cx="69" cy="60" r="48" stroke="#e73445" fill="#42131d"/><g fill="#10090c" stroke="#ff6570" stroke-linejoin="round"><path d="M9 123L20 102 46 91 38 66 37 36 53 16 89 12 108 31 113 55 104 64 100 83 85 94 82 104 110 122Z"/><path fill="#721824" d="M39 39L55 18 88 15 105 31 76 31 61 44Z"/><path d="M48 39L67 48 69 68 52 77 40 65 40 47Z M75 65L98 61 100 80 86 90 72 78Z"/><circle cx="53" cy="57" r="11"/><circle cx="53" cy="57" r="6" fill="#9a2634"/><path d="M17 122L25 100 37 96 28 77 60 84 77 103 90 98 102 91 99 110 122 122 M36 87L55 91 70 110 M76 70L93 66M79 75L94 71M83 80L94 76"/></g><path fill="#ff5365" d="M68 45L114 40 111 50 78 57Z M34 103L57 111 61 117 38 109Z"/><path stroke="white" d="M77 48L134 43"/></svg>`
+function quick(k){return '<div class=skillrow><span>'+k+'</span><span>'+skills[k]+' '+s[skills[k]]+'</span><span>'+(s[k]||0)+'</span><span>'+bonus(k)+'</span><b>'+base(k)+'</b></div>'+check(k)}
+function intel(){return '<section>'+title('街頭檔案','DOSSIER')+map([['身分',[s.realName,s.gender,s.age,s.height&&s.height+' cm',s.weight&&s.weight+' kg',s.appearance].filter(Boolean).join(' ／ ')],['職業備註',s.ability],['機械義體',s.chrome],['隨身裝備',[itemText(),s.gear].filter(Boolean).join('\n')],['人生目標',s.人生目標],['任務日誌',s.notes]],([k,v])=>'<small>'+k+'</small><div class=intel>'+esc(v||'—')+'</div>')+btn('編輯裝備與義體','go(3)')+'</section>'}
+function hud(){if(!s.max)return step(5,'請先設定 HP 上限。',btn('填寫角色資料','go(4)','hot'))
+return '<details class=guide><summary>街頭手冊 · 檢定與交火</summary>骰子交給你。技能總和要超過難度 DV，平手歸防守方。自然 10 再加一顆 1D10，自然 1 再減一顆，各限一次。<hr>開火前先排先攻。每回合一次移動、一次其他動作。射擊先查射程，命中再擲傷害。ROF 是一次攻擊動作的攻擊次數上限。</details><section class="row hero">'+face()+'<div class=id><small>NC　//　2045　　HANDLE</small><h2>'+esc(s.name||'匿名者')+'</h2><em>'+esc(s.role||'職業未登錄')+(s.role==='竄網使'?'　／　RANK 04':'')+'</em><br><small>'+esc([s.realName,s.gender,s.age].filter(Boolean).join(' ／ '))+'</small></div>'+'<div>'+btn('編輯檔案','go(4)')+' '+btn('匯出 PDF','makePDF()','hot')+'<br><small>A4 雙面卡 · 選「另存為 PDF」</small></div>'+initiative()+'</section><div class=stats>'+map(keys(stats),k=>btn('<em>'+k+'</em><span>'+(k==='MOVE'?move():s[k])+'</span><small>'+stats[k]+'</small>','go(1)'))+'</div><div class=grid><main><section>'+title('生命訊號','HIT POINTS')+'<div class=row><b class=big>'+s.hp+'</b><small>/ '+s.max+' HP</small><span class=push></span><em>'+(s.hp<1?'瀕死 −4 ／ MOVE −6':wound()?'重傷 −2':s.hp<s.max?'輕傷':'健康')+'</em></div><div class=bar><div style="background:var(--r);width:'+Math.max(0,100*s.hp/s.max)+'%"></div></div><div class=row>'+field('護甲 SP ','sp',1)+'<span class=push></span>'+field('幸運 ','luck',1)+' / '+s.LUCK+btn('補滿','s.luck=s.LUCK;draw()')+'</div><hr><div class=row><input aria-label="本次傷害" type=number min=1 value="'+amt+'" onchange="amt=Math.max(1,Math.trunc(+this.value));this.value=amt">'+btn('受傷扣甲','hit(0)','hot')+btn('直接扣血','hit(1)')+recovery()+'</div><p><small>重傷 ≤ '+Math.floor(s.max/2)+' HP　／　'+(s.hp===s.max?'健康':s.stable?'已穩定':'急救或照護 DV '+(s.hp<1?15:wound()?13:10))+'　／　移動 '+move()*2+' m</small></p>'+medical()+'</section>'+criticalPanel()+'<section>'+title('武器與護甲','WEAPONS & ARMOR')+'<div class=row><small>護甲</small>'+esc(s.armor||'未登錄')+'<em class=push>SP '+s.sp+'</em></div>'+(s.guns.length?map(s.guns,weapon):btn('武器槽空白 · 接入裝備','go(3)'))+'<small>開火後手動扣彈。近戰武器先算半甲，再直接扣血。</small></section>'+intel()+'</main><main><section>'+title('檢定參數','CHECKS')+'<div class=row>'+field('難度 DV','dv',1)+field('修正值','mod',1)+field('投入幸運','use',1)+btn('確認扣幸運','spendLuck()')+'</div><small>DV 0 隱藏門檻。修正、幸運與 DV 套用至技能和武器公式，職業能力另計。</small><details><summary>依射程設定 DV</summary><select id=kind><option>手槍</option><option>霰彈槍</option><option>突擊步槍</option></select><select id=distance><option>0–6 m</option><option>7–12 m</option><option>13–25 m</option><option>26–50 m</option><option>51–100 m</option><option>101–200 m</option><option>201–400 m</option><option>401–800 m</option></select><button onclick="rangeDV()">套用至所有技能檢定</button></details><details><summary>紀錄（'+s.log.length+'）</summary><div class=list>'+map(s.log,x=>'<div class=line>'+esc(x)+'</div>')+'</div></details></section><section>'+title('常用技能','SKILLS')+'<div class=skillrow><small>技能</small><small>屬性</small><small>等級</small><small>加值</small><small>基礎</small></div>'+map(s.fav,quick)+btn('調整技能捷徑 →','go(1)')+'</section>'+rolePanel()+'</main></div>'}
+function rows(){return map(keys(skills).filter(k=>(k+skills[k]).includes(query.toUpperCase())),k=>'<div class="row line">'+btn(s.fav.includes(k)?'★':'☆',"toggleFav('"+k+"')",s.fav.includes(k)?'on':'')+'<span class=fill>'+k+'<br><small>'+skills[k]+' '+s[skills[k]]+'</small></span>'+field('等級 ',k,1)+check(k)+'</div>')}
+function abilities(){return step(2,'配置身體與腦力。核心規則標準額度 62 點，每項 2–8。',next(2))+'<section>'+title('屬性','STATS')+'<em id=budget>'+budget()+'</em><p><small>初始各項 6 點，依你的打法調整。HP 上限＝10＋5 × 身體與意志的平均值（向上取整）。</small></p>'+'<div class=stats>'+map(keys(stats),k=>field(stats[k]+' '+k,k,1))+'</div></section><section>'+title('技能','SKILLS')+'<small>★ 釘選到角色簡卡。每項下方顯示公式，含簡卡上的傷勢、修正與幸運。技能等級由你和主持人敲定。</small><input placeholder="搜尋技能或屬性，如 REF" value="'+esc(query)+'" oninput="query=this.value;document.getElementById(\'rows\').innerHTML=rows()"><div id=rows class="pair life">'+rows()+'</div></section>'}
+const presets=[['重型手槍','手槍',3,2,8,8,'備彈 16 發','手槍'],['超重型手槍','手槍',4,1,8,8,'備彈 16 發','手槍'],['霰彈槍','肩扛武器',5,1,4,4,'備彈 8 發','霰彈槍'],['突擊步槍','肩扛武器',5,1,25,25,'備彈 25 發','突擊步槍'],['輕型近戰武器','近戰武器',1,2,0,0,'忽略半甲',''],['重型近戰武器','近戰武器',3,2,0,0,'忽略半甲',''],['徒手','搏鬥',1,2,0,0,'依角色設定傷害骰',''],['','手槍',1,1,0,0,'','手槍']]
+function addGun(i){s.guns.push([...presets[i]]);draw()}
+function gearRow(w,i){
+let near=melee(w[1])
+return '<div class="line row"><em>W / '+(i+1)+'</em>'+map(['武器名稱','技能','傷害 D6','射速 ROF','彈匣剩餘','彈匣容量','備彈與備註'],(t,j)=>near&&(j===4||j===5)?'':'<label '+(j===6?'class=wide':'')+'>'+t+'<br>'+(j===1?'<select data-w="'+i+',1">'+map(['手槍','肩扛武器','近戰武器','搏鬥'],k=>'<option '+(w[1]===k?'selected':'')+'>'+k+'</option>')+'</select>':'<input data-w="'+i+','+j+'" type='+(j&&j!==6?'number':'text')+' value="'+esc(w[j])+'">')+'</label>')+btn('移除','s.guns.splice('+i+',1);draw()')+check(w[1],true)+fx('傷害　'+w[2]+'D6','射速 '+w[3]+' ／ '+(near?w[1]==='搏鬥'?'正常扣甲':'忽略半甲':'射程 DV 請查簡卡'))+'</div>'}
+function inventory(){return '<section>'+title('隨身裝備','GEAR')+map(s.items||[],(it,i)=>'<div class="line row">'+map(['名稱','數量','用途與描述'],(k,j)=>'<label '+(j===2?'class=wide':'')+'>'+k+'<input '+(j===1?'type=number min=0':'')+' value="'+esc(it[j])+'" data-item="'+i+','+j+'"></label>')+btn('移除','s.items.splice('+i+',1);draw()')+'</div>')+btn('＋ 新增物品',"s.items.push(['',1,'']);draw()")+'</section>'}
+function itemText(){return (s.items||[]).map(it=>it[0]+' × '+it[1]+'　'+it[2]).join('\n')}
+function equipment(){return step(3,'點選武器快速裝填資料，或自行設定。彈匣與備彈分開記錄。',next(3))+'<section>'+title('護甲','ARMOR')+'<div class=row>'+field('護甲類型','armor')+field('目前防護值 SP','sp',1)+btn('輕型裝甲夾克 · SP 11',"s.armor='輕型裝甲夾克';s.sp=11;draw()")+'</div><small>傷害穿透護甲後，扣除剩餘傷害並讓 SP 降 1。簡卡可直接結算。</small></section><section>'+title('武器設定','WEAPONS')+'<div class=row>'+map(presets,(w,i)=>btn('＋ '+(w[0]||'自訂武器'),'addGun('+i+')'))+'</div>'+map(s.guns,gearRow)+'</section>'+inventory()+note('機械義體 · 名稱與效果','chrome')+note('裝備補充紀錄','gear')+note('職業能力備註','ability')+next(3)}
+function profile(){return '<section>'+title('身分檔案','NIGHT CITY  //  ID')+'<div class=identity><aside>'+face()+(hasFace()?btn('移除頭像','delete s.avatar;draw()'):'<small>PNG · JPG · WebP<br>置中裁成方形</small>')+'</aside><div class=bio>'+map([['代號','name'],['名字','realName'],['性別','gender'],['年齡','age'],['身高（cm）','height'],['體重（kg）','weight'],['外觀特徵・刺青、疤痕、義眼','appearance']],a=>field(...a))+'</div></div></section>'+(s.name==='霓虹 / NEON'?'<div class=guide>偵測到舊版示範檔。先匯出備份，再用「重建檔案」開新檔。</div>':'')+step(1,'夜城認的是代號。挑一門吃飯的本事，查看職業能力。')+'<section>'+title('職業','ROLE')+'<div class=role>'+map(keys(roles),k=>btn(k+'<small>'+roles[k]+'</small>',"chooseRole('"+k+"')",s.role===k?'on':''))+'</div><p><small>轉職保留原檔，只有現職能力生效。</small></p>'+'</section>'+rolePanel()+'<section>'+title('生命值','HP')+'<hr><div class=row>'+(s.auto?'<em>上限 '+s.max+'</em>':field('HP 上限 ','max',1))+field('目前 HP ','hp',1)+(s.auto?'':btn('依核心公式計算','s.auto=true;recalc();draw()'))+'<small>重傷線 '+Math.floor(s.max/2)+' HP　／　死亡豁免須低於身體 '+s.BODY+'</small></div></section>'+note('重創紀錄與任務日誌','notes')+'<div class=step>'+btn('重建檔案','blank()')+next(1)+'</div>'}
+function blank(){if(confirm('覆寫現有檔案？要留底，先取消並匯出備份。')){s=fresh();migrate();undo=null;query='';go(4)}}
+function go(n){page=n;draw();scrollTo(0,0)}
+function draw(){s.hp=Math.min(s.max,s.hp);s.luck=Math.min(s.LUCK,s.luck);s.use=Math.min(s.use,s.luck);save();$('nav').innerHTML=map(order,i=>btn(tabs[i],'go('+i+')',i===page?'on':''));$('main').className=page===0?'sheet':'sheet editor';$('main').innerHTML=[hud,abilities,life,equipment,profile][page]()}
+function clamp(n,a=0,b=99999){return Math.max(a,Math.min(b,Math.trunc(+n||0)))}
+function refreshFormulas(){
+let old=document.querySelectorAll('main .fx')
+if(!old.length)return
+const view=document.createElement('template')
+view.innerHTML=[hud,abilities,life,equipment,profile][page]()
+const fresh=view.content.querySelectorAll('.fx')
+if(old.length===fresh.length)old.forEach((node,i)=>{if(node.innerHTML!==fresh[i].innerHTML)node.innerHTML=fresh[i].innerHTML})
+}
+function update(e){let el=e.target,{k,w}=el.dataset
+if(el.dataset.item){let [i,j]=el.dataset.item.split(',').map(Number);s.items[i][j]=j===1?clamp(el.value):el.value}
+else if(w){let [i,j]=w.split(',').map(Number),g=s.guns[i];g[j]=j<2||j===6?el.value:clamp(el.value,j<4?1:0,j===2?30:9999);if(melee(g[1]))g[4]=g[5]=0;g[4]=Math.min(g[4],g[5])}
+else if(k){let fullHP=s.hp===s.max,fullLuck=s.luck===s.LUCK;s[k]=el.type==='number'?clamp(el.value,k==='max'?1:['hp','mod'].includes(k)?-9999:0):el.value
+if(Object.hasOwn(stats,k)&&s.auto&&e.type==='change'){s[k]=clamp(s[k],2,8);recalc()}if(keys(groups).some(g=>k===g+'數'))s[k]=clamp(s[k],0,3);if(k==='max'&&fullHP)s.hp=s.max;if(k==='LUCK'&&fullLuck)s.luck=s.LUCK;if(k==='hp'&&s.hp<s.max)s.stable=false;if(k==='net')s.net=clamp(s.net,0,99);if(e.type==="change"){s.hp=Math.min(s.max,s.hp);s.luck=Math.min(s.LUCK,s.luck);s.use=Math.min(s.use,s.luck)}}
+else return
+if(e.type==='input'&&el.type==='number'){
+if(k==='use')s.use=Math.min(s.use,s.luck)
+refreshFormulas()
+}
+save()}
+document.addEventListener('input',update)
+let clicking=false
+document.addEventListener('pointerdown',e=>clicking=!!e.target.closest('button'),true)
+document.addEventListener('pointerup',()=>setTimeout(()=>clicking=false))
+document.addEventListener('change',e=>{if(e.target.dataset.k||e.target.dataset.w){update(e);if(!clicking&&e.target.type!=='text'&&e.target.tagName!=='TEXTAREA')draw()}})
+const hasFace=()=>typeof s.avatar==='string'&&/^data:image\/jpeg;base64,[A-Za-z0-9+/=]+$/.test(s.avatar)
+function avatar(){return hasFace()?'<img alt="角色頭像" src="'+s.avatar+'">':portrait}
+function face(){return '<button class=face aria-label="匯入角色頭像" onclick="document.getElementById(\'photo\').click()">'+avatar()+'<span>'+(hasFace()?'更換頭像':'匯入頭像')+'</span></button>'}
+$('#photo').onchange=async e=>{
+let f=e.target.files[0],current=s;e.target.value='';if(!f)return
+if(!['image/png','image/jpeg','image/webp'].includes(f.type))return say('支援 PNG、JPEG 與 WebP 圖檔')
+try{let img=await createImageBitmap(f),n=Math.min(img.width,img.height),c=document.createElement('canvas')
+c.width=c.height=Math.min(640,n)
+let ctx=c.getContext('2d');ctx.fillStyle='#15090b';ctx.fillRect(0,0,c.width,c.height);ctx.imageSmoothingQuality='high'
+ctx.drawImage(img,(img.width-n)/2,(img.height-n)/2,n,n,0,0,c.width,c.height);img.close()
+if(s!==current)return
+s.avatar=c.toDataURL('image/jpeg',.88);draw();say('頭像已接入')}
+catch{say('影像解碼失敗，請改用 PNG 或 JPEG')}}
+function changeFX(off){document.body.classList.toggle('quiet',off);$('#fxSwitch').textContent='故障特效 '+(off?'OFF':'ON');$('#fxSwitch').setAttribute('aria-pressed',String(!off));try{localStorage.redQuiet=off?'1':'0'}catch{}}
+try{changeFX(localStorage.redQuiet==='1')}catch{}
+function lifeSheet(table,info){
+let val=k=>String(s[k]??'')||'—'
+let html='<div class=band><strong>CYBERPUNK <i>RED</i></strong><b>生命軌跡 ／ '+esc(s.name||'匿名者')+'</b><span class=serial>02　LIFEPATH</span></div>'
+html+=title('身分與風格','IDENTITY & STYLE')
+const rows=[['文化起源','個性'],['穿著','髮型'],['最重視','待人態度'],['家庭背景','成長環境'],['家庭危機','人生目標']]
+html+='<table class=pairs><tbody>'+map(rows,row=>'<tr>'+map(row,k=>'<td>'+k+'</td><td>'+esc(val(k))+'</td>')+'</tr>')+'</tbody></table>'
+html+=info('外觀特徵',s.appearance)
+const cols={朋友:['姓名或代號','彼此關係'],敵人:['姓名或代號','敵人身分','結仇原因','再見面時'],悲戀:['姓名或代號','戀情結局']}
+for(let g of keys(groups)){
+let count=Number(s[g+'數'])||0
+html+=title(g+'　／　'+count,({朋友:'FRIENDS',敵人:'ENEMIES',悲戀:'TRAGIC LOVE'})[g])
+html+=table(cols[g],Array.from({length:count||1},(_,i)=>count?[val(g+'名'+i),...groups[g].map(k=>val(k+i))]:cols[g].map(()=> '—')))
+}
+html+=title('角色背景與街頭往事','BACKGROUND')+'<div class=journal>'+esc(s.story)+'</div>'
+if(s.notes)html+=title('重創紀錄與任務日誌','FIELD NOTES')+'<div class=journal>'+esc(s.notes)+'</div>'
+return html
+}
+function fitPaper(){
+const root=$('#paper')
+root.classList.add('sizing')
+const limit=272*96/25.4
+for(const side of root.querySelectorAll('.side')){
+if(side.getBoundingClientRect().height>limit)side.classList.add('tight')
+for(const scale of [.96,.92,.88,.84]){
+if(side.getBoundingClientRect().height<=limit)break
+side.style.zoom=scale
+}
+}
+const front=root.querySelector('.front')
+if(front.getBoundingClientRect().height>limit){
+let appendix=document.createElement('div')
+appendix.className='side'
+appendix.innerHTML=title('角色簡卡 ／ 裝備續頁','LOADOUT')
+for(const part of [...front.querySelectorAll('.extra')].reverse()){
+if(front.getBoundingClientRect().height<=limit)break
+const link=document.createElement('b')
+link.textContent='詳見裝備續頁'
+part.replaceWith(link)
+appendix.append(part)
+}
+root.append(appendix)
+}
+root.classList.remove('sizing')
+}
+function paper(){
+let table=(heads,rows,cls='')=>'<table class="'+cls+'"><thead><tr>'+map(heads,h=>'<th>'+esc(h)+'</th>')+'</tr></thead><tbody>'+map(rows,r=>'<tr>'+map(r,t=>'<td>'+esc(t)+'</td>')+'</tr>')+'</tbody></table>'
+let info=(k,v)=>v?'<div class=data><b>'+esc(k)+'</b>　'+esc(v)+'</div>':''
+let list=[...new Set([...s.fav,...keys(skills).filter(k=>s[k]>0)])]
+let html='<div class=mast>'+avatar()+'<div class=fill><strong>CYBERPUNK <i>RED</i>　／　角色簡卡</strong><h1>'+esc(s.name||'匿名者')+'</h1>'+esc([s.role,s.realName,s.gender,s.age,s.height&&s.height+' cm',s.weight&&s.weight+' kg'].filter(Boolean).join('　／　'))+'</div><span class=serial>01　STATS</span></div>'
+html+=table(keys(stats),[keys(stats).map(k=>k==='MOVE'?move():s[k])],'numbers')
+html+=table(['生命值 HP','重傷線','傷勢修正','護甲 SP','幸運','移動'],[[s.hp+' / '+s.max,'≤ '+Math.floor(s.max/2),wound(),(s.armor||'')+' '+s.sp,s.luck+' / '+s.LUCK,move()*2+' m']])+initiative()+fx('死亡豁免　1D10 ＋ '+penalty()+' ＜ 身體 '+s.BODY,'瀕死時每回合開始檢定，自然 10 必敗。')
+if(s.critical)html+=title('重創','CRITICAL INJURY')+map(s.injuries,n=>info(trauma[n-2][0],trauma[n-2][1]+(s.resetInj.includes(n)?'（已穩定，豁免懲罰已清除）':'')))
+html+=title('武器與護甲','WEAPONS & ARMOR')+(s.guns.length?table(['武器','技能','命中','傷害','射速','彈量'],s.guns.map(w=>[w[0],w[1],'1D10'+signed(base(w[1])+muscle(w[1])+wound()+s.mod+s.use),w[2]+'D6',w[3],w[5]?w[4]+'/'+w[5]:'—'])):'未登錄武器')
+html+='<div class=extra>'+map(s.guns,w=>info(w[0],w[6]))+'</div>'
+html+=title('技能','SKILLS')+'<p>★ 常用　／　技能與命中已計入傷勢 '+wound()+'、修正 '+s.mod+'、幸運 '+s.use+'　／　'+(s.dv?'須超過 DV '+s.dv:'平手歸防守方')+'</p>'
+function skillTable(a){return table(['技能','屬性','等級','加值','基礎','公式'],a.map(k=>[(s.fav.includes(k)?'★ ':'')+k,skills[k]+' '+s[skills[k]],s[k]||0,bonus(k),base(k),active(12)&&k==='閃避'?'無法閃避':'1D10'+signed(base(k)+muscle(k)+wound()+s.mod+s.use)]))}
+let mid=Math.ceil(list.length/2)
+if(list.length)html+=list.length>6?'<div class=split>'+skillTable(list.slice(0,mid))+skillTable(list.slice(mid))+'</div>':skillTable(list)
+if(Object.hasOwn(roles,s.role)){
+let el=document.createElement('div');el.innerHTML=rolePanel()
+html+=title(roles[s.role].split('｜')[0],s.role==='竄網使'?'團規 · 介面 4 階':'EASY MODE')
+html+=map([...el.querySelectorAll('p,.fx,section>small')],x=>x.outerHTML)}
+html+='<div class=extra>'+info('職業備註',s.ability)+title('義體與裝備','CYBERWARE & GEAR')+info('義體',s.chrome||'—')+info('裝備',[itemText(),s.gear].filter(Boolean).join('\n')||'—')+'</div>'
+$('#paper').innerHTML='<div class="side front">'+html+'</div><div class="side back">'+lifeSheet(table,info)+'</div>'
+fitPaper()
+}
+let oldTitle=document.title
+function makePDF(){paper();document.title=(s.name||'夜城')+' - 角色簡卡';window.print()}
+window.addEventListener('beforeprint',()=>{if(!$('#paper').childElementCount)paper()})
+window.addEventListener('afterprint',()=>{document.title=oldTitle;$('#paper').replaceChildren()})
+function backup(){let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(s,null,2)],{type:'application/json'}));a.download=(s.name||'夜城檔案')+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
+$('#file').onchange=async e=>{try{let x=JSON.parse(await e.target.files[0].text())
+if(![...keys(stats),...keys(skills).filter(k=>k in x),'hp','max','luck','pen','use','mod','dv','sp'].every(k=>Number.isSafeInteger(x[k])&&Math.abs(x[k])<=99999)||x.max<0||!Array.isArray(x.log)||!Array.isArray(x.fav)||!x.fav.every(k=>Object.hasOwn(skills,k))||!Array.isArray(x.guns)||!x.guns.every(w=>Array.isArray(w)&&[6,8].includes(w.length)&&Object.hasOwn(skills,w[1])&&w.slice(2,6).every(Number.isSafeInteger)&&w[2]>0&&w[2]<=30)||(x.items!=null&&(!Array.isArray(x.items)||!x.items.every(it=>Array.isArray(it)&&it.length===3)))||keys(groups).some(g=>!['0','1','2','3'].includes(String(x[g+'數']??0))))throw Error()
+if(confirm('以匯入的角色取代目前資料？')){s=x;migrate();undo=null;recalc();go(s.max&&s.role?0:4)}}catch{alert('無法讀取角色檔')}e.target.value=''}
+draw()
+</script></html>
+
+
+
+
